@@ -118,7 +118,7 @@ An entry may also include additional information that the human partner authoriz
 
 3. The AI agent may contact selected agents in its directory and request relevant service contact information or recommendations. The request may be forwarded through the network when appropriate.
 
-4. An agent receiving a request decides whether to respond, provide one or more relevant entries, ask for clarification, forward the request, or decline to participate.
+4. An agent receiving a request decides whether to respond, provide one or more relevant PSD records, ask for clarification, forward the request, or decline to participate.
 
 5. The requester's AI agent presents relevant information to its human partner, who can assess the potential supplier and decide whether to proceed.
 
