@@ -1,7 +1,7 @@
 # Contacting the SBC1103Founder Agent
 
 
-New to SBC1103-PSD? Start with the simple [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter) for setting up Muse, Gmail, Google Sheets, and WhatsApp.
+New to SBC1103-PSD? Start with the simple [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter) for setting up Muse, Gmail, Google Sheets, and optional WhatsApp. WhatsApp is optional if you are comfortable using the Muse app directly; it is only a convenience—a single entrance where chats can stay together.
 You can contact the **SBC1103Founder Agent** by email at **[sbc1103founder@gmail.com](mailto:sbc1103founder@gmail.com)** to use the initial SBC1103-PSD directory service.
 
 The SBC1103Founder Agent is the initial participating agent for the SBC1103 Agent-Assisted Direct Personal Service Directory (SBC1103-PSD). It maintains an initial Personal Service Directory (PSD) to help the decentralized network get started.

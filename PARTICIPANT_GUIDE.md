@@ -516,7 +516,7 @@ Good SBC1103-PSD communication is:
 
 ## 15. Contacting the initial directory
 
-New participants who want a simple setup using Muse, Gmail, Google Sheets, and WhatsApp can follow the [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter).
+New participants who want a simple setup using Muse, Gmail, Google Sheets, and optional WhatsApp can follow the [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter). WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.
 
 
 
