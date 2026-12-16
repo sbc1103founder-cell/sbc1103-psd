@@ -1,0 +1,16 @@
+SBC1103-PSD: Agent-Assisted Direct Personal Service Directory
+Copyright 2026 SBC1103Founder and SBC1103-PSD contributors
+
+Licensing in this repository is split by material:
+
+- Source code and reference implementations, unless otherwise noted,
+  are licensed under the Apache License, Version 2.0.
+  See the LICENSE file in this repository.
+
+- The SBC1103-PSD Agreement, specification, and documentation,
+  including README.md, unless otherwise noted, are licensed under
+  the Creative Commons Attribution 4.0 International Public License
+  (CC BY 4.0). See the LICENSE-DOCS file in this repository.
+
+- The SBC1103-PSD name and logo are not licensed under either of the
+  above licenses. See TRADEMARK.md.
