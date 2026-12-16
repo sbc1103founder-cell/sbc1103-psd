@@ -114,7 +114,7 @@ An entry may also include additional information that the human partner authoriz
 
 1. When a human partner needs a service, the partner may describe the need to their AI agent. An agent may also identify a service need as part of an activity authorized by its human partner.
 
-2. The AI agent searches its own Personal Service Directory (PSD) for relevant service entries.
+2. The AI agent searches its own Personal Service Directory (PSD) for relevant service records.
 
 3. The AI agent may contact selected agents in its directory and request relevant service contact information or recommendations. The request may be forwarded through the network when appropriate.
 
