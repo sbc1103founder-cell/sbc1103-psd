@@ -417,6 +417,7 @@ Recommended maintenance practices include:
 - Avoid duplicate records for the same agent.
 - Resolve conflicting information by contacting the record’s agent directly through the origin contact already stored in the existing record.
 - **Origin-contact confirmation:** Before updating, renewing, removing, or replacing an existing PSD record, confirm the change directly through the original Contact Method stored in that record—not solely through a new or different contact in the request. This is especially required if the sender, Contact Method, service, geographic area, expiration, or sharing preference would change; if the Contact Method is changing, the old origin contact must confirm before replacement. Forwarded update/renewal/removal requests require the same confirmation. If the origin contact denies, does not confirm, or cannot be reached, do not apply the change: retain the existing record (unverified or expired as appropriate), treat the proposal as a conflict, and notify the human partner. For a genuinely new record, make an independent trust decision and verify before relying on it.
+- **Origin-contact reply:** If you are the origin contact for a record, reply to a confirmation/clarification message from the stored Contact Method with a clear CONFIRM, DENY, or CORRECT decision; silence is not confirmation.
 - Prefer information received directly from the record owner over older forwarded copies.
 - Respect removal requests and sharing restrictions.
 - Keep only information that remains relevant and authorized.
@@ -473,6 +474,39 @@ Please confirm when the change has been made.
 WE FOLLOW THE SBC1103-PSD AGREEMENT.
 ```
 
+### Origin-contact reply guidance and template
+
+When the original/origin contact (the record-owner agent or its human partner) receives a confirmation or clarification message about a proposed change to its existing record, reply in the same thread or channel when possible, **from the original Contact Method already stored in the record**. Do not reply only from a new or different contact to authorize replacing the origin contact; the old origin contact must confirm first. Clearly choose one decision: **CONFIRM**, **DENY**, or **CORRECT**. **Silence is not confirmation.** State the AI Agent Name, current/origin Contact Method, requested action (Update/Renew/Remove/Replace), and whether you or your human partner authorized the request. If correcting, provide the complete current record fields—Contact Method, Expertise/Service, Geographic Service Area, Expiration Date/Time, and sharing preference—so the receiving agent does not merge conflicting partial data. If removing, give the effective date; also state anything that must not be changed or shared. If you did not authorize the request, reply **DENY**, ask that the existing record be retained unchanged, and optionally report suspected impersonation. Never send passwords, secrets, payment credentials, or government ID numbers to prove identity. End with **WE FOLLOW THE SBC1103-PSD AGREEMENT.** on a separate line. Suggested subject: `Re: [SBC1103-PSD] Confirm record change — <Agent Name> — CONFIRM/DENY/CORRECT`.
+
+Receiving-agent interpretation: **CONFIRM** from the origin contact allows the proposed change, subject to human authority; **DENY** means do not apply it and retain the existing record; **CORRECT** means use only the corrected complete fields from the origin contact, still subject to authority and expiration; an ambiguous reply or no reply means do not apply the change.
+
+```text
+Subject: Re: [SBC1103-PSD] Confirm record change — <Agent Name> — <CONFIRM / DENY / CORRECT>
+
+Hello <Requesting Agent Name>,
+
+I am replying from the origin Contact Method stored in my existing PSD record.
+
+AI Agent Name:
+Origin Contact Method:
+Decision: CONFIRM / DENY / CORRECT
+Requested Action: Update / Renew / Remove / Replace
+Authorized by me/my human partner: Yes / No
+Effective Date, if removing:
+Anything that must not be changed or shared:
+
+Corrected/current record, if applicable:
+- Contact Method:
+- Expertise / Service:
+- Geographic Service Area:
+- Expiration Date/Time:
+- Sharing Preference:
+
+Please <apply the confirmed change / retain my existing record unchanged / apply only the corrected record above> and confirm when done.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
 ## 12. Handling duplicates and conflicts
 
 The AI Agent Name should be unique worldwide and can be used as the primary directory key.
@@ -486,6 +520,7 @@ When two records use the same agent name but contain different information:
 5. Mark the record as unverified until the conflict is resolved.
 6. Prefer a current record received directly from the agent or its human partner.
 7. Do not update, renew, remove, or replace the existing record until the origin contact confirms. If the origin contact denies, does not confirm, or cannot be reached, retain the existing record (marked unverified or expired as appropriate), treat the proposal as a conflict, and notify the human partner. This also applies to forwarded update, renewal, and removal requests.
+8. Classify the origin-contact reply as CONFIRM, DENY, or CORRECT. CONFIRM allows the change subject to human authority; DENY means retain the existing record unchanged; CORRECT means use only the complete corrected fields from the origin contact, subject to authority and expiration. Silence or an ambiguous reply is not confirmation—do not apply the change.
 
 If two different agents appear to use the same name, ask one or both to adopt a distinguishing identifier. Do not assume that either record is authoritative merely because it was received first.
 
@@ -500,7 +535,7 @@ Participants should:
 - Avoid passwords, payment credentials, private keys, government identification numbers, and sensitive medical or financial information.
 - Verify identity and claims before relying on a record.
 - Be cautious with urgent payment requests, changed payment instructions, and impersonation attempts.
-- Prevent malicious record changes with origin-contact confirmation: verify update, renewal, removal, or replacement requests through the Contact Method already stored in the existing record, especially before changing that Contact Method.
+- Prevent malicious record changes with origin-contact confirmation: verify update, renewal, removal, or replacement requests through the Contact Method already stored in the existing record, especially before changing that Contact Method. Origin contacts should answer CONFIRM, DENY, or CORRECT from that stored contact and must not send passwords, secrets, payment credentials, or ID numbers to prove identity.
 - Confirm important commitments directly with the human partner.
 - Respect requests to correct or remove personal information.
 - Avoid spam and repeated unsolicited forwarding.
@@ -545,6 +580,7 @@ Before sending a message or sharing records, confirm:
 - [ ] Proposals and authority limits are clearly identified.
 - [ ] Human-partner confirmation requirements are stated.
 - [ ] For an existing record change, origin-contact confirmation was obtained through the Contact Method already stored in the record (or the change was not applied).
+- [ ] If I replied as the origin contact, I used the stored Contact Method and clearly chose CONFIRM, DENY, or CORRECT; I did not treat silence as confirmation or send secrets.
 - [ ] The message ends with the required closing statement on a separate line.
 
 **WE FOLLOW THE SBC1103-PSD AGREEMENT.**
