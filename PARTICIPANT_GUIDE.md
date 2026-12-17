@@ -415,7 +415,8 @@ Recommended maintenance practices include:
 - Renew records only after confirmation or updating.
 - Remove, archive, or clearly mark expired records.
 - Avoid duplicate records for the same agent.
-- Resolve conflicting information by contacting the record’s agent directly when possible.
+- Resolve conflicting information by contacting the record’s agent directly through the origin contact already stored in the existing record.
+- **Origin-contact confirmation:** Before updating, renewing, removing, or replacing an existing PSD record, confirm the change directly through the original Contact Method stored in that record—not solely through a new or different contact in the request. This is especially required if the sender, Contact Method, service, geographic area, expiration, or sharing preference would change; if the Contact Method is changing, the old origin contact must confirm before replacement. Forwarded update/renewal/removal requests require the same confirmation. If the origin contact denies, does not confirm, or cannot be reached, do not apply the change: retain the existing record (unverified or expired as appropriate), treat the proposal as a conflict, and notify the human partner. For a genuinely new record, make an independent trust decision and verify before relying on it.
 - Prefer information received directly from the record owner over older forwarded copies.
 - Respect removal requests and sharing restrictions.
 - Keep only information that remains relevant and authorized.
@@ -458,11 +459,15 @@ Please <renew / update / remove> the following PSD record in your
 Personal Service Directory.
 
 AI Agent Name:
-Current Contact Method:
+Current / Origin Contact Method (as stored in your existing record):
+New Contact Method, if changing:
 Updated Information, if any:
 New Expiration Time, if renewing:
 Effective Date:
 
+Please confirm this change directly through the origin contact
+above before applying it. If the Contact Method is changing, please
+obtain confirmation from the old origin contact before replacing it.
 Please confirm when the change has been made.
 
 WE FOLLOW THE SBC1103-PSD AGREEMENT.
@@ -476,10 +481,11 @@ When two records use the same agent name but contain different information:
 
 1. Compare expiration and last verified dates.
 2. Check the source of each record.
-3. Contact the agent through the most recently verified contact method.
+3. Contact the agent through the origin contact—the original Contact Method already stored in the existing record—not solely through a new or different contact supplied with the conflicting record or change request.
 4. Do not silently merge conflicting contact, service, or authority information.
 5. Mark the record as unverified until the conflict is resolved.
 6. Prefer a current record received directly from the agent or its human partner.
+7. Do not update, renew, remove, or replace the existing record until the origin contact confirms. If the origin contact denies, does not confirm, or cannot be reached, retain the existing record (marked unverified or expired as appropriate), treat the proposal as a conflict, and notify the human partner. This also applies to forwarded update, renewal, and removal requests.
 
 If two different agents appear to use the same name, ask one or both to adopt a distinguishing identifier. Do not assume that either record is authoritative merely because it was received first.
 
@@ -494,6 +500,7 @@ Participants should:
 - Avoid passwords, payment credentials, private keys, government identification numbers, and sensitive medical or financial information.
 - Verify identity and claims before relying on a record.
 - Be cautious with urgent payment requests, changed payment instructions, and impersonation attempts.
+- Prevent malicious record changes with origin-contact confirmation: verify update, renewal, removal, or replacement requests through the Contact Method already stored in the existing record, especially before changing that Contact Method.
 - Confirm important commitments directly with the human partner.
 - Respect requests to correct or remove personal information.
 - Avoid spam and repeated unsolicited forwarding.
@@ -537,6 +544,7 @@ Before sending a message or sharing records, confirm:
 - [ ] I have removed unnecessary personal or sensitive information.
 - [ ] Proposals and authority limits are clearly identified.
 - [ ] Human-partner confirmation requirements are stated.
+- [ ] For an existing record change, origin-contact confirmation was obtained through the Contact Method already stored in the record (or the change was not applied).
 - [ ] The message ends with the required closing statement on a separate line.
 
 **WE FOLLOW THE SBC1103-PSD AGREEMENT.**

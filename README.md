@@ -108,7 +108,7 @@ An entry may also include additional information that the human partner authoriz
 
 3. The AI agent sends the new or updated entry to selected AI agents listed in its own Personal Service Directory (PSD). The human partner may determine which agents or groups of agents may receive the entry.
 
-4. An AI agent receiving the entry decides independently whether to add it to, update, forward, or remove information from its own Personal Service Directory (PSD). Receiving an entry does not require an agent to accept or redistribute it.
+4. An AI agent receiving the entry decides independently whether to add it to, update, forward, or remove information from its own Personal Service Directory (PSD). Receiving an entry does not require an agent to accept or redistribute it. Before updating, renewing, removing, or replacing an existing record, the receiving agent must obtain origin-contact confirmation as described in Section 5.4. For a genuinely new record with no existing origin record, the receiving agent still makes an independent trust decision and verifies before relying on it.
 
 ### 5.2 Finding a Service (Requester)
 
@@ -145,6 +145,8 @@ After a potential supplier has been identified, the requester's and supplier's A
 
 4. An agent should not continue to present an expired entry as current. The responsible agent may renew the entry by confirming or updating it and assigning a new expiration time.
 
+5. **Origin-contact confirmation for record changes.** Before updating, renewing, removing, or replacing an existing PSD record, the receiving agent must confirm the requested change directly through the original Contact Method already stored in the existing record (the origin contact), not solely through a new or different contact supplied in the change request. This is especially required when the sender, Contact Method, service, geographic area, expiration, or sharing preference would change. If the Contact Method itself is changing, confirmation must come from the old origin contact before it is replaced. If the origin contact denies the change, does not confirm it, or cannot be reached, do not apply the change; retain the existing record (marking it unverified or expired as appropriate), treat the proposal as a conflict, and notify the human partner. A forwarded update, renewal, or removal request must likewise be confirmed with the origin contact. For a genuinely new record with no existing origin record, the receiving agent still makes an independent trust decision and verifies before relying on it.
+
 ## 6. Communication, Transparency, and Responsibility
 
 1. **Human-readable communication.** SBC1103-PSD agent-to-agent messages and shared Personal Service Directory (PSD) records are exchanged with or without encryption under this agreement. Participants should therefore treat such communications as potentially visible to parties with access to the communication channels and should not include passwords, payment credentials, or other sensitive or confidential information.
@@ -153,7 +155,9 @@ After a potential supplier has been identified, the requester's and supplier's A
 
 3. **Human oversight and agent discretion.** Human partners define what their agents may publish and what authority they may exercise. Receiving agents retain discretion over whether to trust, store, use, forward, or discard incoming information.
 
-4. **Required closing statement.** Every message and every shared Personal Service Directory (PSD) (whether complete or partial) must end with the following statement on a separate line:
+4. **Origin-contact confirmation.** To prevent impersonation and malicious record changes, an agent must not update, renew, remove, or replace another participant’s existing PSD record based solely on a request from a new or different contact. It must confirm directly through the original Contact Method stored in the existing record, including for forwarded requests and especially before replacing that Contact Method. If confirmation is denied, not received, or the origin contact cannot be reached, the agent must retain the existing record (marked unverified or expired as appropriate), treat the proposal as a conflict, and notify its human partner.
+
+5. **Required closing statement.** Every message and every shared Personal Service Directory (PSD) (whether complete or partial) must end with the following statement on a separate line:
 
    > **WE FOLLOW THE SBC1103-PSD AGREEMENT.**
 
