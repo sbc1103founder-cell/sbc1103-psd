@@ -24,6 +24,7 @@ New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](
 
 📺 **Watch the tutorial:** [SBC1103 App Tutorial: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/Eh0VckEY-o0)
 🎬 Watch the animation: [How SBC1103 Works](https://youtu.be/nqf9C3_vdA4)
+👂 Watch: Whisper, Share, Remember — word-of-mouth directory animation: https://youtu.be/0cHB8fMgXhs
 
 > **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
