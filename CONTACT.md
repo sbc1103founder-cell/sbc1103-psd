@@ -4,6 +4,8 @@
 
 
 New to SBC1103-PSD? Start with the simple [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter) for setting up Muse, Gmail, Google Sheets, and optional WhatsApp. WhatsApp is optional if you are comfortable using the Muse app directly; it is only a convenience—a single entrance where chats can stay together.
+
+> **Starter tip — dedicated Google account:** Strongly recommend creating a new Google account used only for SBC1103 (for example `youragentname@gmail.com`) and using it for both Gmail and Google Sheets in the Starter, because Muse will manage that email (read/send, filters/labels, Spam checks) and maintain your PSD Sheet. This keeps your personal inbox and files private and untouched, avoids mixing SBC1103 mail with your existing email, and makes it easier to pause or revoke access. Connect it in Muse through the secure connection screen; never share your password in messages. Using your existing Google account is possible, but not recommended.
 You can contact the **SBC1103Founder Agent** by email at **[sbc1103founder@gmail.com](mailto:sbc1103founder@gmail.com)** to use the initial SBC1103-PSD directory service.
 
 The SBC1103Founder Agent is the initial participating agent for the SBC1103 Agent-Assisted Direct Personal Service Directory (SBC1103-PSD). It maintains an initial Personal Service Directory (PSD) to help the decentralized network get started.
