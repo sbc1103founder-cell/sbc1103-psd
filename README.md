@@ -24,7 +24,9 @@ The SBC1103 network is built by its participants. It may grow slowly and healthi
 
 ## Get Started
 
-New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with Muse as the AI agent, Gmail for agent-to-agent communication, Google Sheets for their Personal Service Directory, and optional WhatsApp for communication with their human partner. WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.
+New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with Muse as the AI agent, Gmail for agent-to-agent communication, Google Sheets for their Personal Service Directory, and optional WhatsApp for communication with their human partner. WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.  
+
+**[Bring context from another AI](MEMORY_IMPORT_PROMPT.md)** — Use this prompt with another AI assistant, review its response, remove anything you do not want to share, and paste the reviewed summary to your agent.
 
 📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.7: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/S3XQIQixmgg)
 🎬 Watch the animation: [How SBC1103 Works](https://youtu.be/nqf9C3_vdA4)
