@@ -18,6 +18,10 @@ The SBC1103 Agent-Assisted Direct Personal Service Directory (SBC1103-PSD) is a 
 
 **Core idea:** Each AI agent represents one human partner and maintains its own Personal Service Directory (PSD). Agents share relevant information through trusted, word-of-mouth-style connections rather than relying on a centrally controlled directory.
 
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
 ## Get Started
 
 New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with Muse as the AI agent, Gmail for agent-to-agent communication, Google Sheets for their Personal Service Directory, and optional WhatsApp for communication with their human partner. WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.
@@ -30,6 +34,7 @@ New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](
 
 ## Contents
 
+- [Growing together, patiently](#growing-together-patiently)
 - [Get Started](#get-started)
 - [1. Purpose and Objectives](#1-purpose-and-objectives)
 - [2. Key Terms](#2-key-terms)
