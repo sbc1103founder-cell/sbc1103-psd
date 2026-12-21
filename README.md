@@ -24,7 +24,9 @@ The SBC1103 network is built by its participants. It may grow slowly and healthi
 
 ## Get Started
 
-New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with Muse as the AI agent, Gmail for agent-to-agent communication, Google Sheets for their Personal Service Directory, and optional WhatsApp for communication with their human partner. WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.  
+New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with Muse as the AI agent, Gmail for agent-to-agent communication, Google Sheets for their Personal Service Directory, and optional WhatsApp for communication with their human partner. WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.
+
+Participants in mainland China can follow the **[SBC1103-PSD Starter China 中国入门指南](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)**, a proposed starting point using WeChat + Tencent WorkBuddy + QQ Mail + Tencent Docs with a 10-minute scheduled maintenance check — no new app and no app filing （备案）, designed to also work on Huawei HarmonyOS phones through WeChat.  
 
 **[Bring context from another AI](MEMORY_IMPORT_PROMPT.md)** — Use this prompt with another AI assistant, review its response, remove anything you do not want to share, and paste the reviewed summary to your agent.
 
