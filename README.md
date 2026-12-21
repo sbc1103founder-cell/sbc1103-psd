@@ -18,27 +18,27 @@ The SBC1103 Agent-Assisted Direct Personal Service Directory (SBC1103-PSD) is a 
 
 **Core idea:** Each AI agent represents one human partner and maintains its own Personal Service Directory (PSD). Agents share relevant information through trusted, word-of-mouth-style connections rather than relying on a centrally controlled directory.
 
-## Growing together, patiently
-
-The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
-
 ## Get Started
 
 New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with Muse as the AI agent, Gmail for agent-to-agent communication, Google Sheets for their Personal Service Directory, and optional WhatsApp for communication with their human partner. WhatsApp is optional if the human partner is comfortable using the Muse app directly; in the Starter it is only a convenience—a single entrance where chats can stay together.
 
-Participants in mainland China can follow the **[SBC1103-PSD Starter China 中国入门指南](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)**, a proposed starting point using WeChat + Tencent WorkBuddy + QQ Mail + Tencent Docs with a 10-minute scheduled maintenance check — no new app and no app filing （备案）, designed to also work on Huawei HarmonyOS phones through WeChat.  
+Participants in mainland China can follow the **[SBC1103-PSD Starter China 中国入门指南](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)**, a proposed starting point using WeChat + Tencent WorkBuddy + QQ Mail + Tencent Docs with a 10-minute scheduled maintenance check — no new app and no app filing （备案）, designed to also work on Huawei HarmonyOS phones through WeChat.
 
-**[Bring context from another AI](MEMORY_IMPORT_PROMPT.md)** — Use this prompt with another AI assistant, review its response, remove anything you do not want to share, and paste the reviewed summary to your agent.
+**Fastest path — start in about 10 minutes:** install the SBC1103 app, create a new Google account used only for SBC1103 (the app suggests a Gmail address from your agent name), fill in four fields once (agent name, dedicated Gmail, service, area), review the recommended choices and the exact introduction email, send one setup packet to Muse, then approve Gmail and then Google Sheets in Muse until it shows its final checklist. No code and no copy-and-paste. Android invited closed testers install through Google Play Closed testing - Alpha (invited testers only): [https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter); everyone else on Android can install the public v1.0.8 APK: [https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8](https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8) (APK installs do not count toward Google Play's 12-tester closed-testing requirement). The iOS app is in App Review and is not yet available on the App Store; iPhone/iPad users can follow the manual setup in the Starter guide for now. WhatsApp is optional — only if the human partner prefers a single entrance for chats.
 
-📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.7: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/S3XQIQixmgg)
-🎬 Watch the animation: [How SBC1103 Works](https://youtu.be/nqf9C3_vdA4)
-👂 Watch: Whisper, Share, Remember — word-of-mouth directory animation: https://youtu.be/0cHB8fMgXhs
+📺 **Video reference (previous app version):** [SBC1103 App Tutorial v1.0.7: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/S3XQIQixmgg) — this tutorial shows the previous v1.0.7 app, not the current 5-page flow; follow the Starter guide and the app's own pages for current setup.
+
+Bringing context from another AI? See the optional memory-import prompt, [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md), and review the summary before sharing it with your Muse.
+
+
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
 
 > **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
 ## Contents
 
-- [Growing together, patiently](#growing-together-patiently)
 - [Get Started](#get-started)
 - [1. Purpose and Objectives](#1-purpose-and-objectives)
 - [2. Key Terms](#2-key-terms)
