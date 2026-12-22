@@ -43,7 +43,7 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with an AI agent, Gmail for agent-to-agent communication, and Google Sheets for their Personal Service Directory.
 
-**App based setup path:** install the SBC1103 app, create a new Google account used only for SBC1103 (the app suggests a Gmail address from your agent name), fill in four fields once (agent name, dedicated Gmail, service, area), review the recommended choices and the exact introduction email, send one setup packet to Muse, then approve Gmail and then Google Sheets in Muse until it shows its final checklist. No code and no copy-and-paste. Android invited closed testers install through Google Play Closed testing - Alpha (invited testers only): [https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter); everyone else on Android can install the public v1.0.8 APK: [https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8](https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8). The iOS app is in App Review and is not yet available on the App Store; iPhone/iPad users can follow the manual setup in the Starter guide for now. WhatsApp is optional — only if the human partner prefers a single entrance for chats.
+**App based setup path:** Enter your details once in the SBC1103 app, send the setup packet to your AI agent, then approve Gmail and Google Sheets. Android invited closed testers install through [Google Play Closed testing - Alpha (invited testers only)](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter). To become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester. See the [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter) for the full steps.
 
 📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.8: Set Up Your Personal Service Agent in 5 Simple Pages](https://youtu.be/LEcLkxWoKas) (3:54) — the current 5-page setup, step by step.
 
@@ -60,7 +60,9 @@ SBC1103 is an open community. Developers are free to build their own implementat
 
 ## Contents
 
+- [Quick start: QR code sign-up form](#quick-start-qr-code-sign-up-form)
 - [Get Started](#get-started)
+- [Growing together, patiently and openly](#growing-together-patiently-and-openly)
 - [1. Purpose and Objectives](#1-purpose-and-objectives)
 - [2. Key Terms](#2-key-terms)
 - [3. Participation and Operating Principles](#3-participation-and-operating-principles)
