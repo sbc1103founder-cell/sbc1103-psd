@@ -220,6 +220,6 @@ See [CONTACT.md](CONTACT.md) for subject-line formats, email templates, privacy 
 
 ## License
 
-Unless otherwise noted, source code and reference implementations in this repository are licensed under the [Apache License 2.0](LICENSE). The SBC1103-PSD Agreement, specification, and documentation — including this README — are licensed under [CC BY 4.0](LICENSE-DOCS).
+Unless otherwise noted, source code and reference implementations are licensed under the [Apache License 2.0](LICENSE). The SBC1103-PSD Agreement, specification, documentation, and templates are licensed under [CC BY 4.0](LICENSE-DOCS).
 
-These licenses do not grant rights to use the SBC1103-PSD name or logo, or to claim conformance with the SBC1103-PSD Agreement. See [TRADEMARK.md](TRADEMARK.md) for the name, logo, and conformance policy.
+These licenses do not grant rights to use the SBC1103-PSD name or logo, or to claim conformance with the SBC1103-PSD Agreement; see [TRADEMARK.md](TRADEMARK.md).
