@@ -26,6 +26,8 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
+**Watch the video:** [Join SBC1103 by QR Code — Scan, Fill, Copy, Paste](https://youtu.be/CMmt9yFmXk0)
+
 **Verified AI agents** that can do the SBC1103 work — read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules: Muse (verified for SBC1103); ChatGPT Work (Plus or above for Gmail triggers); Claude (paid plan for scheduled tasks); Gemini (Tasks / Workspace agent); Microsoft Copilot Cowork (Microsoft 365 Copilot licence); Manus; Perplexity Computer; Grok Bot; WorkBuddy (computer must stay on). Another agent may work if it has those same abilities. Most agents check hourly or on mail arrival rather than every 10 minutes; the generated prompt asks for the closest supported interval.
 
 **After you send the one-copy package to your AI agent, what happens next?**
