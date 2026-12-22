@@ -29,9 +29,11 @@ New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](
 Bringing context from another AI? See the optional memory-import prompt, [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md), and review the summary before sharing it with your Muse.
 
 
-## Growing together, patiently
+## Growing together, patiently and openly
 
 The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another.
 
 > **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
