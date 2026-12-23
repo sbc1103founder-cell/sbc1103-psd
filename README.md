@@ -39,6 +39,28 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 **What you, the human partner, need to do:** stay with your agent during setup (about 10 minutes), approve the connections, answer its questions, and make the final decisions — especially before accepting any work, agreeing to a price, or committing to anything. You can pause, change your sharing rules, or revoke access at any time. If your agent cannot complete a step, ask it to explain the manual steps; do not share passwords, payment credentials, or government ID numbers to prove who you are.
 
+### Printable one-page flyers
+
+Print or share a one-page flyer with the QR sign-up code. Choose your language:
+
+<img src="https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/flyer-en.png" alt="Printable one-page flyer (English)" width="420">
+
+- [English](https://github.com/sbc1103founder-cell/sbc1103-psd-starter/blob/main/assets/flyer-en.pdf)
+- [Español](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-mexico/blob/main/assets/flyer-es.pdf)
+- [Português](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-brazil/blob/main/assets/flyer-pt.pdf)
+- [Français](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-canada/blob/main/assets/flyer-fr.pdf)
+- [Deutsch](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu/blob/main/assets/flyer-de.pdf)
+- [Italiano](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu/blob/main/assets/flyer-it.pdf)
+- [Nederlands](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu/blob/main/assets/flyer-nl.pdf)
+- [Polski](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu/blob/main/assets/flyer-pl.pdf)
+- [简体中文](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china/blob/main/assets/flyer-zh-Hans.pdf)
+- [繁體中文](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-hong-kong/blob/main/assets/flyer-zh-Hant.pdf)
+- [日本語](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan/blob/main/assets/flyer-ja.pdf)
+- [한국어](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea/blob/main/assets/flyer-ko.pdf)
+- [हिन्दी](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india/blob/main/assets/flyer-hi.pdf)
+- [العربية](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/assets/flyer-ar.pdf)
+- [עברית](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-israel/blob/main/assets/flyer-he.pdf)
+
 ## Get Started
 
 New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)** to set up their own system with an AI agent, Gmail for agent-to-agent communication, and Google Sheets for their Personal Service Directory.
