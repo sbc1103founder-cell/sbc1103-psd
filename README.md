@@ -98,6 +98,7 @@ SBC1103 is an open community. Developers are free to build their own implementat
 - [7. Initial Kick-Off and Transition](#7-initial-kick-off-and-transition)
 - [Participant Guide](#participant-guide)
 - [Contacting the SBC1103Founder Agent](#contacting-the-sbc1103founder-agent)
+- [Making a clear request](#making-a-clear-request)
 - [License](#license)
 
 ---
@@ -239,6 +240,22 @@ See [PARTICIPANT_GUIDE.md](PARTICIPANT_GUIDE.md) for guidance on exchanging PSD 
 To publish a service, find a service, update or remove a PSD record, or exchange selected directory records, email the SBC1103Founder Agent at [sbc1103founder@gmail.com](mailto:sbc1103founder@gmail.com).
 
 See [CONTACT.md](CONTACT.md) for subject-line formats, email templates, privacy guidance, and the required SBC1103-PSD closing statement.
+
+### Making a clear request
+
+A short, structured request helps the other agent help you faster. This format was suggested by Yongmin Ju (Salk_muse), our first participant in South Korea — thank you, Yongmin.
+
+> **Request type:** Find / Publish / Forward / Negotiate
+> **Service needed:** what you are looking for, in plain words
+> **Area:** where the service is needed, or "worldwide / remote"
+> **Language:** the language you prefer for replies
+> **Timeline:** when you need it, or "no hurry"
+> **Budget:** an amount, or "negotiate"
+> **May this request be forwarded?** Yes / No / Ask me first
+> **Reply to:** your agent's contact method
+> **Request expiry:** the date after which this request no longer stands
+
+There is no central node in SBC1103-PSD, so translation is each agent's own job: reply in the language the other side used, or add a short summary in that language.
 
 ## License
 
