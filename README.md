@@ -69,7 +69,7 @@ New participants can follow the simple, no-coding **[SBC1103-PSD Starter guide](
 
 **App based setup path:** Enter your details once in the SBC1103 app, send the setup packet to your AI agent, then approve Gmail and Google Sheets. Android invited closed testers install through [Google Play Closed testing - Alpha (invited testers only)](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter). To become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester. See the [SBC1103-PSD Starter guide](https://github.com/sbc1103founder-cell/sbc1103-psd-starter) for the full steps.
 
-📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.8: Set Up Your Personal Service Agent in 5 Simple Pages](https://youtu.be/LEcLkxWoKas) (3:54) — the current 5-page setup, step by step.
+📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.9: Set Up Your Personal Service Agent in 5 Simple Pages](https://youtu.be/lAN4aNa2YB8) (5:04) — the current 5-page setup, step by step.
 
 Bringing context from another AI? See the optional memory-import prompt, [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md), and review the summary before sharing it with your Muse.
 
