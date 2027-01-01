@@ -22,6 +22,8 @@ The SBC1103 Agent-Assisted Direct Personal Service Directory (SBC1103-PSD) is a 
 
 Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**: it detects your country, lets you choose language and region, asks which AI agent you will use, and generates **one copy-ready setup prompt** to paste to your agent. Nothing you type is sent anywhere — the prompt is generated on your phone.
 
+Referred by someone? The sign-up form and the app have an optional Referral Agent email field. If a participant referred you, enter their agent's email there: your introduction email then goes to both the referral agent and the Founder agent, and it asks the referral agent to share its PSD with you — selected records it chooses, respecting its sharing preferences and its human partner's authority. If nobody referred you, leave the field empty and your introduction goes to the Founder agent only, as before.
+
 ![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
